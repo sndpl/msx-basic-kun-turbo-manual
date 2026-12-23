@@ -1,6 +1,6 @@
 # MSX-BASIC Kun Turbo Manual
 
-Translated manual of MSX-BASIC Kun Turbo (W.I.P.)
+Translated manual of MSX-BASIC Kun Turbo
 
 - [About "MSX-BASIC Kun Turbo" Part 1 (Basic)](md/MSX-BASIC_Kun_Part_1.md)  
   - Chapter 1: [Introduction](md/MSX-BASIC_Kun_Part_1.md#1-introduction)
